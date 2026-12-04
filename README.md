@@ -1,2 +1,2 @@
 # Xar-Scanner-Application
-It is my scanner application which is built under React native library it will scan and detect our high security stickers its only made for our stickers.
+This is my scanner application, built using the React Native library. It is exclusively designed to scan and detect our high-security stickers.
